@@ -1,8 +1,9 @@
-import React from "react";
+import React, {useCallback, useContext, useEffect} from "react";
 import { LocationDisplay } from "./LocationDisplay";
 import { validateCategoryXML, validateTextsXML } from "../utils/validateXML";
 import { useLocalizedTexts } from "../hooks/useLocalizedTexts";
 import { Loading } from "./Loading";
+import {CategoriesContext} from "../context/CategoriesContext.jsx";
 
 const parse = (xml) => {
   return xml.trim().replace('\n', '');
@@ -10,7 +11,9 @@ const parse = (xml) => {
 
 const STATUSES = ['none', 'not-linked', 'linked', 'tracking'];
 
-export const Category = ({ category }) => {
+export const Category = ({ category, state, handleCategoryChanged }) => {
+  const {setCategory} = useContext(CategoriesContext)
+
   const textsData = useLocalizedTexts({
     file: 'texts.xml',
     validator: validateTextsXML,
@@ -23,11 +26,27 @@ export const Category = ({ category }) => {
     parser: (xmlJson) => xmlJson.category
   });
 
-  const [status, setStatus] = React.useState(0);
+  const initialStatus = useCallback(() => {
+    switch (state) {
+      case 'none': return 0;
+      case 'not-linked': return 1;
+      case 'linked': return 2;
+      case 'tracking': return 3;
+    }
+  }, [state])
+
+  const [status, setStatus] = React.useState(initialStatus());
 
   const changeStatus = () => {
-    setStatus((status + 1) % STATUSES.length);
+    const newStatus = (status + 1) % STATUSES.length;
+    setCategory(category, STATUSES[newStatus]);
+    setStatus(newStatus);
+    handleCategoryChanged()
   }
+
+  useEffect(() => {
+    setStatus(initialStatus());
+  }, [state, initialStatus])
 
   const modalId = `${category}Modal`;
   const modalLabelId = `${category}ModalLabel`;
