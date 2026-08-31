@@ -1,0 +1,33 @@
+[
+    {
+        "name": "Signal",
+        "video": "https://www.youtube.com/watch?v=RJR59AGsO10",
+        "categories": {
+            "contact_info": "linked",
+            "contacts": "not-linked",
+            "user_content": "not-linked",
+            "identifiers": "not-linked"
+        }
+    },
+
+    {
+        "name": "Amazon",
+        "video": "https://www.youtube.com/watch?v=H0MugdUnH7M",
+        "categories": {
+            "health": "linked",
+            "purchases": "linked",
+            "financial": "linked",
+            "location": "linked",
+            "contact_info": "linked",
+            "contacts": "not-linked",
+            "user_content": "linked",
+            "search": "linked",
+            "browsing": "linked",
+            "identifiers": "linked",
+            "usage_data": "linked",
+            "sensitive_data": "linked",
+            "diagnostics": "linked",
+            "other_data": "linked"
+        }
+    }
+]

@@ -1,30 +1,30 @@
 <category>
-  <name>Purchases</name>
+  <name>Identifiers</name>
   <definition>
-    Health and medical data, which includes data from any user provided
-    health or medical data. This also contains fitness and exercise data,
-    including the Motion and Fitness API. This includes things like your
-    device’s accelerometers, gyroscopes, pedometer, magnetometer, and
-    barometer. This can be collected for user interactions, fitness
-    tracking, health-related matters, and more. For example, a game might
-    use accelerometer and gyroscope input to control on screen game
-    behavior, which technically falls under this health category as motion
-    data.
+    This is data like your screen name, handle, account ID, assigned user ID, customer number, or other user- or
+    account-level ID that can be used to identify a particular user or account. It can also be your device’s advertising
+    identifier, or other device-level ID. This type of data is very common, and weirdly enough, might not be considered
+    directly identifiable on its own, despite its name.
   </definition>
   <benefits>
-    Having a music playlist go along with a workout. Having a third-party
-    health tracking app track steps (like Garmin, Pokemon Go). This data
-    normally requires permission to be collected, but please ensure it is
-    optional within the privacy policy.
+    Customized username on a social media platform. Better security for apps that are utilizing device-based
+    authentication.
   </benefits>
   <consequences>
-    While not normally sold, data that is collected could be used against
-    you in insurance-related schemes, as we have seen before.
+    If a username can be linked to you via other identifying information, like your name, that could have wider privacy
+    consequences if you reuse that username across all services.
   </consequences>
   <searchTerms>
-    <term>accelerometers</term>
-    <term>accelerometers</term>
-    <term>accelerometers</term>
-    <term>accelerometers</term>
+    <term>account ID</term>
+    <term>advertising ID</term>
+    <term>customer number</term>
+    <term>device ID</term>
+    <term>handle</term>
+    <term>IMEI</term>
+    <term>MAC address</term>
+    <term>screen name</term>
+    <term>serial number</term>
+    <term>user name</term>
+    <term>UUID</term>
   </searchTerms>
 </category>

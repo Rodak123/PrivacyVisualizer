@@ -1,10 +1,9 @@
 <category>
   <name>Contact Info</name>
   <definition>
-    Having a music playlist go along with a workout. Having a third-party
-    health tracking app track steps (like Garmin, Pokemon Go). This data
-    normally requires permission to be collected, but please ensure it is
-    optional within the privacy policy.
+    Information such as first or last name, email address, phone number, home address, physical address,
+    mailing address, or any other information that can be used to contact you outside an app or website. This
+    information is considered directly identifiable.
   </definition>
   <benefits>
     Getting items shipped to you that you ordered using online shopping, a
