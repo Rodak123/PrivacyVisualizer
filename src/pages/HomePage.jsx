@@ -1,11 +1,12 @@
-import React from "react";
+import React, {useState} from "react";
 import { ThemeToggle } from "../components/ThemeToggle";
 import { Link } from "../components/Link";
-import { Category } from "../components/Category";
 import { LanguageSelect } from "../components/LanguageSelect";
 import { createFileName, useScreenshot } from "use-react-screenshot";
 import { useLocalizedTexts } from "../hooks/useLocalizedTexts";
 import { validateTextsXML } from "../utils/validateXML";
+import { Companies } from "../components/Companies.jsx";
+import { Categories } from "../components/Categories.jsx";
 
 export const HomePage = () => {
   const textsData = useLocalizedTexts({
@@ -33,6 +34,17 @@ export const HomePage = () => {
 
   const getImage = () => takeScreenshot(categoriesRef.current).then(downloadImage);
 
+  // Handles company selection
+  const [selectedCompany, setSelectedCompany] = useState(null);
+
+  const changeSelection = (companyName) => {
+    setSelectedCompany(companyName);
+  }
+
+  const handleCategoryChanged = () => {
+    setSelectedCompany(null);
+  }
+
   return (
     <>
       <header id="header" className="d-flex px-2 mt-1 align-items-center justify-content-between">
@@ -52,24 +64,10 @@ export const HomePage = () => {
             {textsData?.referenceLink}
           </Link>
         </div>
-        <div className="d-flex flex-column pt-2" style={{ maxWidth: '600px' }}>
-          <div className="w-100 row justify-content-center p-2" style={{ backgroundColor: 'var(--bs-body-bg)' }} ref={categoriesRef}>
-            <Category category="health" />
-            <Category category="purchases" />
-            <Category category="financial" />
-            <Category category="location" />
-            <Category category="contact_info" />
-            <Category category="contacts" />
-            <Category category="user_content" />
-            <Category category="search" />
-            <Category category="browsing" />
-            <Category category="identifiers" />
-            <Category category="usage_data" />
-            <Category category="sensitive_info" />
-            <Category category="diagnostics" />
-            <Category category="other_data" />
-          </div>
-        </div>
+
+        <Categories ref={categoriesRef} handleCategoryChanged={handleCategoryChanged} />
+
+        <Companies selectedCompany={selectedCompany} changeSelection={changeSelection} />
       </main>
       <footer id="footer" className="d-flex px-2 gap-2 justify-content-end align-items-center">
         <Link href="https://github.com/Rodak123/PrivacyVisualizer" className="text-decoration-none fs-6">[ {textsData?.sourceCode} ]</Link>

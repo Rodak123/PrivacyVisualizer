@@ -1,0 +1,211 @@
+[
+    {
+        "name": "Signal",
+        "video": "https://www.youtube.com/watch?v=RJR59AGsO10",
+        "categories": {
+            "health": "none",
+            "purchases": "none",
+            "financial": "none",
+            "location": "none",
+            "contact_info": "linked",
+            "contacts": "not-linked",
+            "user_content": "not-linked",
+            "search": "none",
+            "browsing": "none",
+            "identifiers": "not-linked",
+            "usage_data": "none",
+            "sensitive_info": "none",
+            "diagnostics": "none",
+            "other_data": "none"
+        }
+    },
+
+    {
+        "name": "Amazon",
+        "video": "https://www.youtube.com/watch?v=H0MugdUnH7M",
+        "categories": {
+            "health": "linked",
+            "purchases": "linked",
+            "financial": "linked",
+            "location": "linked",
+            "contact_info": "linked",
+            "contacts": "not-linked",
+            "user_content": "linked",
+            "search": "linked",
+            "browsing": "linked",
+            "identifiers": "linked",
+            "usage_data": "linked",
+            "sensitive_info": "linked",
+            "diagnostics": "linked",
+            "other_data": "linked"
+        }
+    },
+
+    {
+        "name": "OpenAI (ChatGPT)",
+        "video": "https://www.youtube.com/watch?v=ICaU6auX1Fo",
+        "categories": {
+            "health": "none",
+            "purchases": "linked",
+            "financial": "linked",
+            "location": "linked",
+            "contact_info": "linked",
+            "contacts": "none",
+            "user_content": "linked",
+            "search": "none",
+            "browsing": "linked",
+            "identifiers": "linked",
+            "usage_data": "linked",
+            "sensitive_info": "linked",
+            "diagnostics": "linked",
+            "other_data": "linked"
+        }
+    },
+
+    {
+        "name": "Honey",
+        "video": "https://www.youtube.com/watch?v=1UDNIH4JOb4",
+        "categories": {
+            "health": "none",
+            "purchases": "linked",
+            "financial": "linked",
+            "location": "linked",
+            "contact_info": "linked",
+            "contacts": "linked",
+            "user_content": "linked",
+            "search": "linked",
+            "browsing": "linked",
+            "identifiers": "linked",
+            "usage_data": "linked",
+            "sensitive_info": "linked",
+            "diagnostics": "linked",
+            "other_data": "linked"
+        }
+    },
+
+    {
+        "name": "Anthropic (Claude)",
+        "video": "https://www.youtube.com/watch?v=f9s-8Stql3M",
+        "categories": {
+            "health": "linked",
+            "purchases": "linked",
+            "financial": "linked",
+            "location": "linked",
+            "contact_info": "linked",
+            "contacts": "none",
+            "user_content": "linked",
+            "search": "linked",
+            "browsing": "linked",
+            "identifiers": "linked",
+            "usage_data": "linked",
+            "sensitive_info": "linked",
+            "diagnostics": "linked",
+            "other_data": "linked"
+        }
+    },
+
+    {
+        "name": "Proton",
+        "video": "https://www.youtube.com/watch?v=Tf-fmWi8FRA",
+        "categories": {
+            "health": "none",
+            "purchases": "linked",
+            "financial": "linked",
+            "location": "not-linked",
+            "contact_info": "linked",
+            "contacts": "none",
+            "user_content": "linked",
+            "search": "none",
+            "browsing": "not-linked",
+            "identifiers": "linked",
+            "usage_data": "not-linked",
+            "sensitive_info": "not-linked",
+            "diagnostics": "not-linked",
+            "other_data": "not-linked"
+        }
+    },
+
+    {
+        "name": "Google",
+        "video": "https://www.youtube.com/watch?v=aWGP86FjS5A",
+        "categories": {
+            "health": "linked",
+            "purchases": "not-linked",
+            "financial": "not-linked",
+            "location": "linked",
+            "contact_info": "linked",
+            "contacts": "not-linked",
+            "user_content": "linked",
+            "search": "not-linked",
+            "browsing": "not-linked",
+            "identifiers": "linked",
+            "usage_data": "linked",
+            "sensitive_info": "linked",
+            "diagnostics": "linked",
+            "other_data": "not-linked"
+        }
+    },
+
+    {
+        "name": "Steam",
+        "video": "https://www.youtube.com/watch?v=LHK8nK5rFt4",
+        "categories": {
+            "health": "none",
+            "purchases": "none",
+            "financial": "linked",
+            "location": "linked",
+            "contact_info": "linked",
+            "contacts": "none",
+            "user_content": "linked",
+            "search": "none",
+            "browsing": "linked",
+            "identifiers": "linked",
+            "usage_data": "linked",
+            "sensitive_info": "none",
+            "diagnostics": "linked",
+            "other_data": "linked"
+        }
+    },
+
+    {
+        "name": "Discord",
+        "video": "https://www.youtube.com/watch?v=vrXIC-TXIIA",
+        "categories": {
+            "health": "linked",
+            "purchases": "linked",
+            "financial": "linked",
+            "location": "linked",
+            "contact_info": "linked",
+            "contacts": "linked",
+            "user_content": "linked",
+            "search": "none",
+            "browsing": "linked",
+            "identifiers": "linked",
+            "usage_data": "linked",
+            "sensitive_info": "linked",
+            "diagnostics": "linked",
+            "other_data": "linked"
+        }
+    },
+
+    {
+        "name": "Meta",
+        "video": "https://www.youtube.com/watch?v=7jRZMNYHGSU",
+        "categories": {
+            "health": "linked",
+            "purchases": "linked",
+            "financial": "linked",
+            "location": "linked",
+            "contact_info": "linked",
+            "contacts": "linked",
+            "user_content": "linked",
+            "search": "linked",
+            "browsing": "linked",
+            "identifiers": "linked",
+            "usage_data": "linked",
+            "sensitive_info": "linked",
+            "diagnostics": "linked",
+            "other_data": "linked"
+        }
+    }
+]

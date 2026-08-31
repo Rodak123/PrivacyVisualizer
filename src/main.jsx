@@ -7,13 +7,16 @@ import { App } from './App.jsx'
 import { BrowserRouter } from 'react-router-dom'
 import { ThemeProvider } from "./provider/ThemeProvider";
 import { LocaleProvider } from "./provider/LocaleProvider";
+import {CategoriesProvider} from "./provider/CategoriesProvider.jsx";
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <BrowserRouter>
       <ThemeProvider>
         <LocaleProvider>
-          <App />
+          <CategoriesProvider>
+            <App/>
+          </CategoriesProvider>
         </LocaleProvider>
       </ThemeProvider>
     </BrowserRouter>
